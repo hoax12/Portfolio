@@ -488,9 +488,9 @@ footer{border-top:1px solid var(--line-2);padding:40px 0 48px}
 
     <!-- STAT STRIP -->
     <div class="stats reveal">
-      <div class="stat"><div class="num"><span>0/105</span></div><div class="lbl">SlackLine proven hard-constraint violations per planner on feasible development runs</div></div>
+      <div class="stat"><div class="num"><span>GTFS</span></div><div class="lbl">SlackLine deterministic transit schedule verification</div></div>
       <div class="stat"><div class="num"><span>184–236</span> ms</div><div class="lbl">SlackLine warm offline p50 across three personas</div></div>
-      <div class="stat"><div class="num"><span>60/60</span></div><div class="lbl">PathForward frozen synthetic reference dispositions matched</div></div>
+      <div class="stat"><div class="num"><span>YAML</span></div><div class="lbl">PathForward versioned policy evaluation</div></div>
       <div class="stat"><div class="num"><span>3</span></div><div class="lbl">Publications &amp; preprints (Springer + arXiv)</div></div>
     </div>
     <p style="margin-top:12px;color:var(--muted);font-size:12px">Project-reported local benchmarks; see linked evaluation reports for conditions and limitations.</p>
@@ -518,14 +518,14 @@ footer{border-top:1px solid var(--line-2);padding:40px 0 48px}
       <article class="card reveal" data-tilt>
         <div class="ctop"><h3>SlackLine — Constraint-aware AI planning</h3><span class="cidx">01</span></div>
         <p>Six-stage pipeline separating model ranking and narration from deterministic scheduling, GTFS transit verification and independent auditing. Bounded repair, keyless fallback and memoized SQLite timetables.</p>
-        <div class="metric">0/105 proven hard violations per planner vs 27/105 LLM-only · cold p50 1.70–2.48 s</div>
+        <div class="metric">Offline cold p50 1.70–2.48 s across three personas</div>
         <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">GTFS</span><span class="tag">Gemini / Groq</span><span class="tag">SSE</span></div>
         <div class="link-row"><a class="ilink" href="https://github.com/hoax12/SlackLine" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="ilink" href="https://github.com/hoax12/SlackLine/blob/main/docs/RESULTS.md" target="_blank" rel="noopener">Benchmark <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
       </article>
       <article class="card reveal" data-tilt>
         <div class="ctop"><h3>PathForward — Policy-aware decision engine</h3><span class="cidx">02</span></div>
         <p>Utility assistance screening prototype with adaptive intake, confirmed typed facts, versioned YAML rules and transactional PostgreSQL state. Optional model adapters propose facts; deterministic rules decide.</p>
-        <div class="metric">60/60 frozen synthetic dispositions · isolated local successful p95 174–244 ms</div>
+        <div class="metric">Isolated local successful-request p95 174–244 ms</div>
         <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Alembic</span><span class="tag">React</span><span class="tag">Docker</span><span class="tag">k6</span></div>
         <div class="link-row"><a class="ilink" href="https://github.com/hoax12/PathForward" target="_blank" rel="noopener">GitHub / demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="ilink" href="https://github.com/hoax12/PathForward/blob/master/docs/EVALUATION.md" target="_blank" rel="noopener">Evaluation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="ilink" href="https://github.com/hoax12/PathForward/blob/master/docs/PERFORMANCE.md" target="_blank" rel="noopener">Performance <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
       </article>
